@@ -1,3 +1,4 @@
+#LINK WEB https://ecommerce-application-ivory.vercel.app/
 # MONOLITH — Full-Stack E-Commerce Web Application
 
 A complete, production-structured full-stack e-commerce web application built with **React**, **TypeScript**, **Tailwind CSS**, **Node.js**, **Express.js**, and **MySQL** (`mysql2`), featuring JWT authentication, bcrypt password hashing, transactional checkout, order tracking, and a role-protected Admin Dashboard.
