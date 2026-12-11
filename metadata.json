@@ -1,0 +1,6 @@
+{
+  "name": "MONOLITH — Modern Hardware & Lifestyle Store",
+  "description": "Full-stack e-commerce storefront with product catalog, cart, Cash on Delivery checkout, order tracking, and protected admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
